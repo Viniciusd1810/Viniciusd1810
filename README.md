@@ -31,16 +31,6 @@ Outside work, I build backend systems, AI agents and automations in Python, runn
 
 ## 📌 Featured Projects
 
-### 💰 [Personal Finances System](https://github.com/Viniciusd1810/personal-finances-system)
-
-Long-term personal finance system, built incrementally as a real software engineering project:
-
-* Test-Driven Development (TDD) with Pytest
-* Domain and business rule modeling
-* Layered architecture and dependency injection
-* Test doubles (fakes) instead of heavy mocking
-* Secure password handling
-
 ### 🛰️ Vehicle Tracking & Telemetry Platform *(private)*
 
 Fleet and vehicle tracking platform with web, mobile, backend and firmware, serving clients in Brazil and abroad. I build the **WhatsApp AI agent** that handles customer onboarding and support, and help run the self-hosted Linux/Docker infrastructure.
